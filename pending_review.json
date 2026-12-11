@@ -946,5 +946,23 @@
     "confidence_score": 30,
     "confidence_reason": "Lineup / multi-anime post requires manual splitting",
     "extracted_clean_title": "Ani-One India Adds Blue Lock as Its First Tamil & Telugu Dubbed Anime Tamil and Telugu dubs of Blue Lock Seasons 1 and 2 stream daily on Ani-One India's YouTube channel from November 23, 2026"
+  },
+  {
+    "video_id": "https://animemirchi.com/the-apothecary-diaries-movie-india-release-date/",
+    "video_title": "[AnimeMirchi] The Apothecary Diaries Movie Gets Indian Theatrical Release in March 2027 Crunchyroll and Sony Pictures India release the film on March 26, 2027, in Japanese with English subtitles and an English dub.",
+    "video_url": "https://animemirchi.com/the-apothecary-diaries-movie-india-release-date/",
+    "published_at": "Thu, 10 Dec 2026 10:46:00 +0000",
+    "source": "website:animemirchi",
+    "detected_languages": [
+      "Hindi"
+    ],
+    "detected_channels": [],
+    "medium": "OTT",
+    "is_lineup": true,
+    "status": "needs_review",
+    "notes": "⚠️ LINEUP / MULTI-ANIME ARTICLE: Do NOT accept as a single entry! Open link to extract individual anime titles.",
+    "confidence_score": 30,
+    "confidence_reason": "Lineup / multi-anime post requires manual splitting",
+    "extracted_clean_title": "The Apothecary Diaries Movie Gets Indian Theatrical Release in March 2027 Crunchyroll and Sony Pictures India release the film on March 26, 2027, in Japanese with English subtitles and an English dub."
   }
 ]
