@@ -982,5 +982,23 @@
     "confidence_score": 30,
     "confidence_reason": "Lineup / multi-anime post requires manual splitting",
     "extracted_clean_title": "Fairy Tail Episodes Released in India (Seasons 1–6) List of Fairy Tail Season 1–6 episodes released in India in Hindi"
+  },
+  {
+    "video_id": "https://animemirchi.com/fairy-tail-episodes-released-in-india-season-7-8/",
+    "video_title": "[AnimeMirchi] Fairy Tail Episodes Released in India (Seasons 7–8) List of Fairy Tail Season 7–8 episodes released in India in Hindi",
+    "video_url": "https://animemirchi.com/fairy-tail-episodes-released-in-india-season-7-8/",
+    "published_at": "Tue, 15 Dec 2026 11:30:00 +0000",
+    "source": "website:animemirchi",
+    "detected_languages": [
+      "Hindi"
+    ],
+    "detected_channels": [],
+    "medium": "OTT",
+    "is_lineup": true,
+    "status": "needs_review",
+    "notes": "⚠️ LINEUP / MULTI-ANIME ARTICLE: Do NOT accept as a single entry! Open link to extract individual anime titles.",
+    "confidence_score": 30,
+    "confidence_reason": "Lineup / multi-anime post requires manual splitting",
+    "extracted_clean_title": "Fairy Tail Episodes Released in India (Seasons 7–8) List of Fairy Tail Season 7–8 episodes released in India in Hindi"
   }
 ]
