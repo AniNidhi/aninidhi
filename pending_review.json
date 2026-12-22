@@ -1000,5 +1000,29 @@
     "confidence_score": 30,
     "confidence_reason": "Lineup / multi-anime post requires manual splitting",
     "extracted_clean_title": "Fairy Tail Episodes Released in India (Seasons 7–8) List of Fairy Tail Season 7–8 episodes released in India in Hindi"
+  },
+  {
+    "video_id": "https://animemirchi.com/naruto-shippuden-sony-yay-season-17-to-18/",
+    "video_title": "[AnimeMirchi] Naruto Shippuden Sony YAY! (Season 17–18, Episodes 362–393): Full Guide List of Naruto Shippuden Episodes from Season 17–18 Aired on Sony YAY! in Hindi, Tamil, Telugu, Malayalam and Bengali dubs.",
+    "video_url": "https://animemirchi.com/naruto-shippuden-sony-yay-season-17-to-18/",
+    "published_at": "Tue, 22 Dec 2026 11:30:00 +0000",
+    "source": "website:animemirchi",
+    "detected_languages": [
+      "Hindi",
+      "Tamil",
+      "Telugu",
+      "Malayalam",
+      "Bengali"
+    ],
+    "detected_channels": [
+      "Sony YAY!"
+    ],
+    "medium": "TV",
+    "is_lineup": true,
+    "status": "needs_review",
+    "notes": "⚠️ LINEUP / MULTI-ANIME ARTICLE: Do NOT accept as a single entry! Open link to extract individual anime titles.",
+    "confidence_score": 30,
+    "confidence_reason": "Lineup / multi-anime post requires manual splitting",
+    "extracted_clean_title": "Naruto Shippuden Sony YAY! (Season 17–18, Episodes 362–393): Full Guide List of Naruto Shippuden Episodes from Season 17–18 Aired on Sony YAY! in Hindi, Tamil, Telugu, Malayalam and Bengali dubs."
   }
 ]
