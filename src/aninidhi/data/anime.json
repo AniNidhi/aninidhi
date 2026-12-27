@@ -9171,48 +9171,6 @@
   },
   {
     "id": 302,
-    "title": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
-    "original_title": null,
-    "genres": [],
-    "season": null,
-    "season_year": null,
-    "episodes": null,
-    "studio": null,
-    "synopsis": null,
-    "poster_url": null,
-    "mal_id": null,
-    "mal_url": null,
-    "anilist_id": null,
-    "anilist_url": null,
-    "imdb_id": null,
-    "imdb_url": null,
-    "imdb_rating": null,
-    "hindi_available": true,
-    "hindi_dubs": [
-      {
-        "platform": "Crunchyroll",
-        "release_date": "2024-04-23",
-        "status": "Finished",
-        "media_type": "series"
-      },
-      {
-        "platform": "Anime Times (Prime Video)",
-        "release_date": "2025-08-01",
-        "status": "Finished",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2025-12-05",
-        "status": "Finished",
-        "media_type": "series"
-      }
-    ],
-    "notes": null,
-    "status": "Finished"
-  },
-  {
-    "id": 303,
     "title": "Fairy Tail (Season 5)",
     "original_title": null,
     "genres": [],
@@ -9242,7 +9200,7 @@
     "status": "Finished"
   },
   {
-    "id": 304,
+    "id": 303,
     "title": "Sword Art Online (Season 1-2)",
     "original_title": null,
     "genres": [],
@@ -9272,7 +9230,7 @@
     "status": "Finished"
   },
   {
-    "id": 305,
+    "id": 304,
     "title": "My Clueless First Friend",
     "original_title": null,
     "genres": [],
@@ -9302,7 +9260,7 @@
     "status": "Finished"
   },
   {
-    "id": 306,
+    "id": 305,
     "title": "Goblin Slayer",
     "original_title": null,
     "genres": [],
@@ -9332,7 +9290,7 @@
     "status": "Finished"
   },
   {
-    "id": 307,
+    "id": 306,
     "title": "Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense (Season 1)",
     "original_title": null,
     "genres": [],
@@ -9362,7 +9320,7 @@
     "status": "Finished"
   },
   {
-    "id": 308,
+    "id": 307,
     "title": "One Punch Man (Season 3)",
     "original_title": null,
     "genres": [],
@@ -9392,7 +9350,7 @@
     "status": "Finished"
   },
   {
-    "id": 309,
+    "id": 308,
     "title": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire",
     "original_title": null,
     "genres": [],
@@ -9428,7 +9386,7 @@
     "status": "Finished"
   },
   {
-    "id": 310,
+    "id": 309,
     "title": "Weathering With You (Movie)",
     "original_title": null,
     "genres": [],
@@ -9458,7 +9416,7 @@
     "status": "Finished"
   },
   {
-    "id": 311,
+    "id": 310,
     "title": "Your Name (Movie)",
     "original_title": null,
     "genres": [],
@@ -9488,7 +9446,7 @@
     "status": "Finished"
   },
   {
-    "id": 312,
+    "id": 311,
     "title": "If My Favorite Pop Idol Made It to the Budokan, I Would Die",
     "original_title": null,
     "genres": [],
@@ -9518,7 +9476,7 @@
     "status": "Finished"
   },
   {
-    "id": 313,
+    "id": 312,
     "title": "Fairy Tail (Season 6)",
     "original_title": null,
     "genres": [],
@@ -9548,7 +9506,7 @@
     "status": "Finished"
   },
   {
-    "id": 314,
+    "id": 313,
     "title": "My Hero Academia (Season 1-3)",
     "original_title": null,
     "genres": [],
@@ -9578,7 +9536,7 @@
     "status": "Finished"
   },
   {
-    "id": 315,
+    "id": 314,
     "title": "Sentenced to Be a Hero",
     "original_title": null,
     "genres": [],
@@ -9608,7 +9566,7 @@
     "status": "Finished"
   },
   {
-    "id": 316,
+    "id": 315,
     "title": "Hana-Kimi",
     "original_title": null,
     "genres": [],
@@ -9638,7 +9596,7 @@
     "status": "Finished"
   },
   {
-    "id": 317,
+    "id": 316,
     "title": "Dark Moon: The Blood Altar",
     "original_title": null,
     "genres": [],
@@ -9668,7 +9626,7 @@
     "status": "Finished"
   },
   {
-    "id": 318,
+    "id": 317,
     "title": "Fire Force (Season 3 Cour 2)",
     "original_title": null,
     "genres": [],
@@ -9698,7 +9656,7 @@
     "status": "Finished"
   },
   {
-    "id": 319,
+    "id": 318,
     "title": "The daily life of the immortal King (Season 5)",
     "original_title": null,
     "genres": [],
@@ -9728,7 +9686,7 @@
     "status": "Finished"
   },
   {
-    "id": 320,
+    "id": 319,
     "title": "You and I Are Polar Opposites",
     "original_title": null,
     "genres": [],
@@ -9758,7 +9716,7 @@
     "status": "Finished"
   },
   {
-    "id": 321,
+    "id": 320,
     "title": "My Hero Academia (Season 4-7)",
     "original_title": null,
     "genres": [],
@@ -9788,7 +9746,7 @@
     "status": "Finished"
   },
   {
-    "id": 322,
+    "id": 321,
     "title": "Theatre of Darkness: Yamishibai (Season 1)",
     "original_title": null,
     "genres": [],
@@ -9818,7 +9776,7 @@
     "status": "Finished"
   },
   {
-    "id": 323,
+    "id": 322,
     "title": "Kunon the Sorcerer Can See",
     "original_title": null,
     "genres": [],
@@ -9848,7 +9806,7 @@
     "status": "Finished"
   },
   {
-    "id": 324,
+    "id": 323,
     "title": "There Was a Cute Girl in the Hero's Party, So I Tried Confessing to Her",
     "original_title": null,
     "genres": [],
@@ -9878,7 +9836,7 @@
     "status": "Finished"
   },
   {
-    "id": 325,
+    "id": 324,
     "title": "Fairy Tail (Season 7)",
     "original_title": null,
     "genres": [],
@@ -9908,7 +9866,7 @@
     "status": "Finished"
   },
   {
-    "id": 326,
+    "id": 325,
     "title": "An Adventurer's Daily Grind at Age 29",
     "original_title": null,
     "genres": [],
@@ -9938,7 +9896,7 @@
     "status": "Finished"
   },
   {
-    "id": 327,
+    "id": 326,
     "title": "Jujutsu Kaisen: The Culling Game Part 1 (Season 3)",
     "original_title": null,
     "genres": [],
@@ -9968,7 +9926,7 @@
     "status": "Finished"
   },
   {
-    "id": 328,
+    "id": 327,
     "title": "Roll Over and Die",
     "original_title": null,
     "genres": [],
@@ -9998,7 +9956,7 @@
     "status": "Finished"
   },
   {
-    "id": 329,
+    "id": 328,
     "title": "A Misanthrope Teaches a Class for Demi-Humans",
     "original_title": null,
     "genres": [],
@@ -10028,7 +9986,7 @@
     "status": "Finished"
   },
   {
-    "id": 330,
+    "id": 329,
     "title": "Trigun Stargaze",
     "original_title": null,
     "genres": [],
@@ -10058,7 +10016,7 @@
     "status": "Finished"
   },
   {
-    "id": 331,
+    "id": 330,
     "title": "Frieren: Beyond Journey's End (Season 2)",
     "original_title": null,
     "genres": [],
@@ -10088,7 +10046,7 @@
     "status": "Finished"
   },
   {
-    "id": 332,
+    "id": 331,
     "title": "Yuri on Ice",
     "original_title": null,
     "genres": [],
@@ -10118,7 +10076,7 @@
     "status": "Finished"
   },
   {
-    "id": 333,
+    "id": 332,
     "title": "Terror In Resonance",
     "original_title": null,
     "genres": [],
@@ -10148,7 +10106,7 @@
     "status": "Finished"
   },
   {
-    "id": 334,
+    "id": 333,
     "title": "Baki-Dou: The Invincible Samurai",
     "original_title": null,
     "genres": [],
@@ -10178,7 +10136,7 @@
     "status": "Finished"
   },
   {
-    "id": 335,
+    "id": 334,
     "title": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability (Season 2)",
     "original_title": null,
     "genres": [],
@@ -10214,7 +10172,7 @@
     "status": "Finished"
   },
   {
-    "id": 336,
+    "id": 335,
     "title": "Jack-of-All-Trades, Party of None",
     "original_title": null,
     "genres": [],
@@ -10244,7 +10202,7 @@
     "status": "Finished"
   },
   {
-    "id": 337,
+    "id": 336,
     "title": "To Be Hero X",
     "original_title": null,
     "genres": [],
@@ -10274,7 +10232,7 @@
     "status": "Finished"
   },
   {
-    "id": 338,
+    "id": 337,
     "title": "Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense (Season 2)",
     "original_title": null,
     "genres": [],
@@ -10304,7 +10262,7 @@
     "status": "Finished"
   },
   {
-    "id": 339,
+    "id": 338,
     "title": "Scum of the Brave",
     "original_title": null,
     "genres": [],
@@ -10334,7 +10292,7 @@
     "status": "Finished"
   },
   {
-    "id": 340,
+    "id": 339,
     "title": "Captain Tsubasa",
     "original_title": null,
     "genres": [],
@@ -10364,7 +10322,7 @@
     "status": "Finished"
   },
   {
-    "id": 341,
+    "id": 340,
     "title": "Steel Ball Run: JoJo's Bizarre Adventure (1st Stage)",
     "original_title": null,
     "genres": [],
@@ -10394,7 +10352,7 @@
     "status": "Finished"
   },
   {
-    "id": 342,
+    "id": 341,
     "title": "The Rising of the Shield Hero (Season 1-2)",
     "original_title": null,
     "genres": [],
@@ -10424,7 +10382,7 @@
     "status": "Finished"
   },
   {
-    "id": 343,
+    "id": 342,
     "title": "Release That Witch",
     "original_title": null,
     "genres": [],
@@ -10454,7 +10412,7 @@
     "status": "Finished"
   },
   {
-    "id": 344,
+    "id": 343,
     "title": "Dr. Stone: Science Future (Season 4 Cour-3)",
     "original_title": null,
     "genres": [],
@@ -10484,7 +10442,7 @@
     "status": "Finished"
   },
   {
-    "id": 345,
+    "id": 344,
     "title": "Grand Blue Dreaming",
     "original_title": null,
     "genres": [],
@@ -10514,7 +10472,7 @@
     "status": "Finished"
   },
   {
-    "id": 346,
+    "id": 345,
     "title": "Final Fantasy: The Spirits Within (2001)",
     "original_title": null,
     "genres": [],
@@ -10544,7 +10502,7 @@
     "status": "Finished"
   },
   {
-    "id": 347,
+    "id": 346,
     "title": "Cells At Work! (Season 1)",
     "original_title": null,
     "genres": [],
@@ -10580,7 +10538,7 @@
     "status": "Finished"
   },
   {
-    "id": 348,
+    "id": 347,
     "title": "Dandelion",
     "original_title": null,
     "genres": [],
@@ -10610,7 +10568,7 @@
     "status": "Finished"
   },
   {
-    "id": 349,
+    "id": 348,
     "title": "Agents of the Four Seasons: Dance of Spring",
     "original_title": null,
     "genres": [],
@@ -10640,7 +10598,7 @@
     "status": "Finished"
   },
   {
-    "id": 350,
+    "id": 349,
     "title": "Reborn as a Vending Machine, I Now Wander the Dungeon (Season 3)",
     "original_title": null,
     "genres": [],
@@ -10670,7 +10628,7 @@
     "status": "Finished"
   },
   {
-    "id": 351,
+    "id": 350,
     "title": "The Beginning After the End (Season 2)",
     "original_title": null,
     "genres": [],
@@ -10700,7 +10658,7 @@
     "status": "Finished"
   },
   {
-    "id": 352,
+    "id": 351,
     "title": "Witch Hat Atelier",
     "original_title": null,
     "genres": [],
@@ -10730,7 +10688,7 @@
     "status": "Finished"
   },
   {
-    "id": 353,
+    "id": 352,
     "title": "Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense (S1-2)",
     "original_title": null,
     "genres": [],
@@ -10760,7 +10718,7 @@
     "status": "Finished"
   },
   {
-    "id": 354,
+    "id": 353,
     "title": "Dorohedoro (Season 1)",
     "original_title": null,
     "genres": [],
@@ -10790,7 +10748,7 @@
     "status": "Finished"
   },
   {
-    "id": 355,
+    "id": 354,
     "title": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
     "original_title": null,
     "genres": [],
@@ -10820,7 +10778,7 @@
     "status": "Finished"
   },
   {
-    "id": 356,
+    "id": 355,
     "title": "The Angel Next Door Spoils Me Rotten (Season 2)",
     "original_title": null,
     "genres": [],
@@ -10850,7 +10808,7 @@
     "status": "Finished"
   },
   {
-    "id": 357,
+    "id": 356,
     "title": "Tokyo Ghoul: Pinto (OVA)",
     "original_title": null,
     "genres": [],
@@ -10880,7 +10838,7 @@
     "status": "Finished"
   },
   {
-    "id": 358,
+    "id": 357,
     "title": "Liar Game",
     "original_title": null,
     "genres": [],
@@ -10910,7 +10868,7 @@
     "status": "Airing"
   },
   {
-    "id": 359,
+    "id": 358,
     "title": "Fairy Tail (Season 8)",
     "original_title": null,
     "genres": [],
@@ -10940,7 +10898,7 @@
     "status": "Finished"
   },
   {
-    "id": 360,
+    "id": 359,
     "title": "Marriagetoxin",
     "original_title": null,
     "genres": [],
@@ -10970,7 +10928,7 @@
     "status": "Finished"
   },
   {
-    "id": 361,
+    "id": 360,
     "title": "Eren the Southpaw",
     "original_title": null,
     "genres": [],
@@ -11000,7 +10958,7 @@
     "status": "Finished"
   },
   {
-    "id": 362,
+    "id": 361,
     "title": "Tokyo Ghoul: Jack (OVA)",
     "original_title": null,
     "genres": [],
@@ -11030,7 +10988,7 @@
     "status": "Finished"
   },
   {
-    "id": 363,
+    "id": 362,
     "title": "The Warrior Princess and the Barbaric King",
     "original_title": null,
     "genres": [],
@@ -11060,7 +11018,7 @@
     "status": "Finished"
   },
   {
-    "id": 364,
+    "id": 363,
     "title": "Chainsaw Man – The Movie: Reze Arc",
     "original_title": null,
     "genres": [],
@@ -11090,7 +11048,7 @@
     "status": "Finished"
   },
   {
-    "id": 365,
+    "id": 364,
     "title": "My Hero Academia (Season 8)",
     "original_title": null,
     "genres": [],
@@ -11126,7 +11084,7 @@
     "status": "Finished"
   },
   {
-    "id": 366,
+    "id": 365,
     "title": "Wistoria: Wand and Sword (Season 2)",
     "original_title": null,
     "genres": [],
@@ -11156,7 +11114,7 @@
     "status": "Finished"
   },
   {
-    "id": 367,
+    "id": 366,
     "title": "Cells at Work! (Season 2)",
     "original_title": null,
     "genres": [],
@@ -11186,7 +11144,7 @@
     "status": "Finished"
   },
   {
-    "id": 368,
+    "id": 367,
     "title": "Cells at Work! Code Black",
     "original_title": null,
     "genres": [],
@@ -11216,7 +11174,7 @@
     "status": "Finished"
   },
   {
-    "id": 369,
+    "id": 368,
     "title": "Karna The Guardian",
     "original_title": null,
     "genres": [],
@@ -11246,7 +11204,7 @@
     "status": "Finished"
   },
   {
-    "id": 370,
+    "id": 369,
     "title": "Grand Blue Dreaming (Season 2)",
     "original_title": null,
     "genres": [],
@@ -11276,7 +11234,7 @@
     "status": "Finished"
   },
   {
-    "id": 371,
+    "id": 370,
     "title": "Dorohedoro (Season 2)",
     "original_title": null,
     "genres": [],
@@ -11306,7 +11264,7 @@
     "status": "Finished"
   },
   {
-    "id": 372,
+    "id": 371,
     "title": "Fullmetal Alchemist (2003)",
     "original_title": null,
     "genres": [],
@@ -11352,7 +11310,7 @@
     ]
   },
   {
-    "id": 373,
+    "id": 372,
     "title": "Ironman: Rise of Technovore (2013)",
     "original_title": null,
     "genres": [],
@@ -11382,7 +11340,7 @@
     "status": "Finished"
   },
   {
-    "id": 374,
+    "id": 373,
     "title": "Naruto",
     "original_title": null,
     "genres": [],
@@ -11413,7 +11371,7 @@
     "status": "Finished"
   },
   {
-    "id": 375,
+    "id": 374,
     "title": "Scarlet (2025)",
     "original_title": null,
     "genres": [],
@@ -11443,7 +11401,7 @@
     "status": "Finished"
   },
   {
-    "id": 376,
+    "id": 375,
     "title": "One-Punch Man (Season 3)",
     "original_title": null,
     "genres": [],
@@ -11473,7 +11431,7 @@
     "status": "Finished"
   },
   {
-    "id": 377,
+    "id": 376,
     "title": "Spy x Family (Season 3)",
     "original_title": null,
     "genres": [],
@@ -11509,7 +11467,7 @@
     "status": "Finished"
   },
   {
-    "id": 378,
+    "id": 377,
     "title": "Snowball Earth",
     "original_title": null,
     "genres": [],
@@ -11545,7 +11503,7 @@
     "status": "Finished"
   },
   {
-    "id": 379,
+    "id": 378,
     "title": "One-Punch Man (Season 1)",
     "original_title": null,
     "genres": [],
@@ -11581,7 +11539,7 @@
     "status": "Finished"
   },
   {
-    "id": 380,
+    "id": 379,
     "title": "One-Punch Man (Season 2)",
     "original_title": null,
     "genres": [],
@@ -11617,7 +11575,7 @@
     "status": "Finished"
   },
   {
-    "id": 381,
+    "id": 380,
     "title": "One Piece: Egghead Arc",
     "original_title": null,
     "genres": [],
@@ -11662,7 +11620,7 @@
     "status": "Finished"
   },
   {
-    "id": 382,
+    "id": 381,
     "title": "Milky Subway: The Galactic Limited Express – The Movie (2026)",
     "original_title": null,
     "genres": [],
@@ -11692,7 +11650,7 @@
     "status": "Finished"
   },
   {
-    "id": 383,
+    "id": 382,
     "title": "Gantz (Season 1)",
     "original_title": null,
     "genres": [],
@@ -11722,7 +11680,7 @@
     "status": "Finished"
   },
   {
-    "id": 384,
+    "id": 383,
     "title": "Re:Zero – Starting Life in Another World -Memory Snow- (OVA)",
     "original_title": null,
     "genres": [],
@@ -11752,7 +11710,7 @@
     "status": "Finished"
   },
   {
-    "id": 385,
+    "id": 384,
     "title": "Re:Zero – Starting Life in Another World -The Frozen Bond- (OVA)",
     "original_title": null,
     "genres": [],
@@ -11782,7 +11740,7 @@
     "status": "Finished"
   },
   {
-    "id": 386,
+    "id": 385,
     "title": "Skeleton Knight in Another World (Season 1)",
     "original_title": null,
     "genres": [],
@@ -11812,7 +11770,7 @@
     "status": "Finished"
   },
   {
-    "id": 387,
+    "id": 386,
     "title": "My Hero Academia (Season 1)",
     "original_title": null,
     "genres": [],
@@ -11848,7 +11806,7 @@
     "status": "Finished"
   },
   {
-    "id": 388,
+    "id": 387,
     "title": "Naruto the Movie: Ninja Clash in the Land of Snow (2004)",
     "original_title": null,
     "genres": [],
@@ -11878,7 +11836,7 @@
     "status": "Finished"
   },
   {
-    "id": 389,
+    "id": 388,
     "title": "Farming Life in Another World (Season 1)",
     "original_title": null,
     "genres": [],
@@ -11908,7 +11866,7 @@
     "status": "Finished"
   },
   {
-    "id": 390,
+    "id": 389,
     "title": "Farming Life in Another World (Season 2)",
     "original_title": null,
     "genres": [],
@@ -11938,7 +11896,7 @@
     "status": "Finished"
   },
   {
-    "id": 391,
+    "id": 390,
     "title": "Watari-kun's Collapse",
     "original_title": null,
     "genres": [],
@@ -11968,7 +11926,7 @@
     "status": "Finished"
   },
   {
-    "id": 392,
+    "id": 391,
     "title": "The Rising of the Shield Hero (Season 3)",
     "original_title": null,
     "genres": [],
@@ -11998,7 +11956,7 @@
     "status": "Finished"
   },
   {
-    "id": 393,
+    "id": 392,
     "title": "The Rising of the Shield Hero (Season 4)",
     "original_title": null,
     "genres": [],
@@ -12028,7 +11986,7 @@
     "status": "Finished"
   },
   {
-    "id": 394,
+    "id": 393,
     "title": "Baki-Dou: The Invincible Samurai (Cour-2)",
     "original_title": null,
     "genres": [],
@@ -12058,7 +12016,7 @@
     "status": "Finished"
   },
   {
-    "id": 395,
+    "id": 394,
     "title": "Arifureta: From Commonplace to World's Strongest (Season 1)",
     "original_title": null,
     "genres": [],
@@ -12088,7 +12046,7 @@
     "status": "Finished"
   },
   {
-    "id": 396,
+    "id": 395,
     "title": "Blue Box (Season 1)",
     "original_title": null,
     "genres": [],
@@ -12118,7 +12076,7 @@
     "status": "Finished"
   },
   {
-    "id": 397,
+    "id": 396,
     "title": "Gantz (Season 2)",
     "original_title": null,
     "genres": [],
@@ -12148,7 +12106,7 @@
     "status": "Finished"
   },
   {
-    "id": 398,
+    "id": 397,
     "title": "Daemons of the Shadow Realm",
     "original_title": null,
     "genres": [],
@@ -12184,7 +12142,7 @@
     "status": "Airing"
   },
   {
-    "id": 399,
+    "id": 398,
     "title": "Sparks of Tomorrow",
     "original_title": null,
     "genres": [],
@@ -12214,7 +12172,7 @@
     "status": "Airing"
   },
   {
-    "id": 400,
+    "id": 399,
     "title": "Clevatess (Season 2)",
     "original_title": null,
     "genres": [],
@@ -12244,7 +12202,7 @@
     "status": "Airing"
   },
   {
-    "id": 401,
+    "id": 400,
     "title": "Thunder 3",
     "original_title": null,
     "genres": [],
@@ -12274,7 +12232,7 @@
     "status": "Airing"
   },
   {
-    "id": 402,
+    "id": 401,
     "title": "Smoking Behind the Supermarket with You",
     "original_title": null,
     "genres": [],
@@ -12304,7 +12262,7 @@
     "status": "Airing"
   },
   {
-    "id": 403,
+    "id": 402,
     "title": "Captain Tsubasa (Season 2: Jr. Youth Arc)",
     "original_title": null,
     "genres": [],
@@ -12334,7 +12292,7 @@
     "status": "Airing"
   },
   {
-    "id": 404,
+    "id": 403,
     "title": "Arifureta: From Commonplace to World's Strongest (Season 2)",
     "original_title": null,
     "genres": [],
@@ -12364,7 +12322,7 @@
     "status": "Finished"
   },
   {
-    "id": 405,
+    "id": 404,
     "title": "Haikyu!! (Season 4 Cour-1)",
     "original_title": null,
     "genres": [],
@@ -12400,7 +12358,7 @@
     "status": "Finished"
   },
   {
-    "id": 406,
+    "id": 405,
     "title": "Haikyu!! OVA (4&5)",
     "original_title": null,
     "genres": [],
@@ -12430,7 +12388,7 @@
     "status": "Finished"
   },
   {
-    "id": 407,
+    "id": 406,
     "title": "Chainsmoker Cat",
     "original_title": null,
     "genres": [],
@@ -12460,7 +12418,7 @@
     "status": "Airing"
   },
   {
-    "id": 408,
+    "id": 407,
     "title": "My Hero Academia (SP1: More)",
     "original_title": null,
     "genres": [],
@@ -12490,7 +12448,7 @@
     "status": "Finished"
   },
   {
-    "id": 409,
+    "id": 408,
     "title": "Campfire Cooking in Another World with My Absurd Skill (Season 2)",
     "original_title": null,
     "genres": [],
@@ -12526,7 +12484,7 @@
     "status": "Airing"
   },
   {
-    "id": 410,
+    "id": 409,
     "title": "Tokyo Ghoul (Season 1)",
     "original_title": null,
     "genres": [],
@@ -12562,7 +12520,7 @@
     "status": "Finished"
   },
   {
-    "id": 411,
+    "id": 410,
     "title": "My Hero Academia: Vigilantes (Season 1)",
     "original_title": null,
     "genres": [],
@@ -12598,7 +12556,7 @@
     "status": "Finished"
   },
   {
-    "id": 412,
+    "id": 411,
     "title": "Oshi no Ko (Season 1)",
     "original_title": null,
     "genres": [],
@@ -12628,7 +12586,7 @@
     "status": "Finished"
   },
   {
-    "id": 413,
+    "id": 412,
     "title": "I Became a Legend after My 10 Year-Long Last Stand",
     "original_title": null,
     "genres": [],
@@ -12658,7 +12616,7 @@
     "status": "Airing"
   },
   {
-    "id": 414,
+    "id": 413,
     "title": "Daemons of the Shadow Realm (Season 1 Cour-2)",
     "original_title": null,
     "genres": [],
@@ -12688,7 +12646,7 @@
     "status": "Airing"
   },
   {
-    "id": 415,
+    "id": 414,
     "title": "Mob Psycho 100 (Season 1)",
     "original_title": null,
     "genres": [],
@@ -12724,7 +12682,7 @@
     "status": "Finished"
   },
   {
-    "id": 416,
+    "id": 415,
     "title": "Liar Game (Season 1 Cour-2)",
     "original_title": null,
     "genres": [],
@@ -12754,7 +12712,7 @@
     "status": "Airing"
   },
   {
-    "id": 417,
+    "id": 416,
     "title": "Demon Slayer: Infinity Castle (Movie)",
     "original_title": null,
     "genres": [],
@@ -12784,7 +12742,7 @@
     "status": "Finished"
   },
   {
-    "id": 418,
+    "id": 417,
     "title": "Trapped in a Dating Sim (Season 2)",
     "original_title": null,
     "genres": [],
@@ -12814,7 +12772,7 @@
     "status": "Airing"
   },
   {
-    "id": 419,
+    "id": 418,
     "title": "Tomb Raider King",
     "original_title": null,
     "genres": [],
@@ -12844,7 +12802,7 @@
     "status": "Airing"
   },
   {
-    "id": 420,
+    "id": 419,
     "title": "My Hero Academia: Vigilantes (Season 2)",
     "original_title": null,
     "genres": [],
@@ -12880,7 +12838,7 @@
     "status": "Finished"
   },
   {
-    "id": 421,
+    "id": 420,
     "title": "Oshi no Ko (Season 2)",
     "original_title": null,
     "genres": [],
@@ -12910,7 +12868,7 @@
     "status": "Finished"
   },
   {
-    "id": 422,
+    "id": 421,
     "title": "Hanaori-san Still Wants to Fight in the Next Life",
     "original_title": null,
     "genres": [],
@@ -12940,7 +12898,7 @@
     "status": "Airing"
   },
   {
-    "id": 423,
+    "id": 422,
     "title": "Arifureta: From Commonplace to World's Strongest (Season 3)",
     "original_title": null,
     "genres": [],
@@ -12970,7 +12928,7 @@
     "status": "Finished"
   },
   {
-    "id": 424,
+    "id": 423,
     "title": "The Elusive Samurai (Season 2)",
     "original_title": null,
     "genres": [],
@@ -13000,7 +12958,7 @@
     "status": "Airing"
   },
   {
-    "id": 425,
+    "id": 424,
     "title": "Mob Psycho 100 (Season 2)",
     "original_title": null,
     "genres": [],
@@ -13036,7 +12994,7 @@
     "status": "Finished"
   },
   {
-    "id": 426,
+    "id": 425,
     "title": "The Ribbon Hero",
     "original_title": null,
     "genres": [],
@@ -13066,7 +13024,7 @@
     "status": "Finished"
   },
   {
-    "id": 427,
+    "id": 426,
     "title": "Bleach: Thousand-Year Blood War (Part 4: The Calamity)",
     "original_title": null,
     "genres": [],
@@ -13096,7 +13054,7 @@
     "status": "Finished"
   },
   {
-    "id": 428,
+    "id": 427,
     "title": "Tokyo Ghoul: √A (Season 2)",
     "original_title": null,
     "genres": [],
@@ -13132,7 +13090,7 @@
     "status": "Finished"
   },
   {
-    "id": 429,
+    "id": 428,
     "title": "Oshi no Ko (Season 3)",
     "original_title": null,
     "genres": [],
@@ -13162,7 +13120,7 @@
     "status": "Finished"
   },
   {
-    "id": 430,
+    "id": 429,
     "title": "Konosuba (Season 1)",
     "original_title": null,
     "genres": [],
@@ -13192,7 +13150,7 @@
     "status": "Finished"
   },
   {
-    "id": 431,
+    "id": 430,
     "title": "Overlord (Season 1)",
     "original_title": null,
     "genres": [],
@@ -13228,7 +13186,7 @@
     "status": "Finished"
   },
   {
-    "id": 432,
+    "id": 431,
     "title": "Mob Psycho 100 (OVA)",
     "original_title": null,
     "genres": [],
@@ -13258,7 +13216,7 @@
     "status": "Finished"
   },
   {
-    "id": 433,
+    "id": 432,
     "title": "Mob Psycho 100 (Season 3)",
     "original_title": null,
     "genres": [],
@@ -13288,7 +13246,7 @@
     "status": "Finished"
   },
   {
-    "id": 434,
+    "id": 433,
     "title": "Overlord (Season 2)",
     "original_title": null,
     "genres": [],
@@ -13324,7 +13282,7 @@
     "status": "Finished"
   },
   {
-    "id": 435,
+    "id": 434,
     "title": "Hana-Kimi (Season 2)",
     "original_title": null,
     "genres": [],
@@ -13354,7 +13312,7 @@
     "status": "Airing"
   },
   {
-    "id": 436,
+    "id": 435,
     "title": "The Exiled Heavy Knight Knows How to Game the System",
     "original_title": null,
     "genres": [],
@@ -13390,7 +13348,7 @@
     "status": "Airing"
   },
   {
-    "id": 437,
+    "id": 436,
     "title": "Black Torch",
     "original_title": null,
     "genres": [],
@@ -13420,7 +13378,7 @@
     "status": "Airing"
   },
   {
-    "id": 438,
+    "id": 437,
     "title": "Mobile Suit Gundam Hathaway: The Sorcery of Nymph Circe",
     "original_title": null,
     "genres": [],
@@ -13450,7 +13408,7 @@
     "status": "Finished"
   },
   {
-    "id": 439,
+    "id": 438,
     "title": "Grand Blue Dreaming (Season 3)",
     "original_title": null,
     "genres": [],
@@ -13480,7 +13438,7 @@
     "status": "Airing"
   },
   {
-    "id": 440,
+    "id": 439,
     "title": "Tokyo Ghoul: re (Season 3)",
     "original_title": null,
     "genres": [],
@@ -13516,7 +13474,7 @@
     "status": "Finished"
   },
   {
-    "id": 441,
+    "id": 440,
     "title": "Overlord (Season 3)",
     "original_title": null,
     "genres": [],
@@ -13552,7 +13510,7 @@
     "status": "Finished"
   },
   {
-    "id": 442,
+    "id": 441,
     "title": "Death Note: Relight – Visions of a God (Special)",
     "original_title": null,
     "genres": [],
@@ -13582,7 +13540,7 @@
     "status": "Finished"
   },
   {
-    "id": 443,
+    "id": 442,
     "title": "Fullmetal Alchemist: Brotherhood",
     "original_title": null,
     "genres": [],
@@ -13633,7 +13591,7 @@
     "status": "Finished"
   },
   {
-    "id": 444,
+    "id": 443,
     "title": "Naruto Shippuden",
     "original_title": null,
     "genres": [],
@@ -13692,7 +13650,7 @@
     "status": "Finished"
   },
   {
-    "id": 445,
+    "id": 444,
     "title": "Sword Art Online (Season 1)",
     "original_title": null,
     "genres": [],
@@ -13728,7 +13686,7 @@
     "status": "Finished"
   },
   {
-    "id": 446,
+    "id": 445,
     "title": "Lord of Mysteries (Special 1-3)",
     "original_title": null,
     "genres": [],
@@ -13758,7 +13716,7 @@
     "status": "Finished"
   },
   {
-    "id": 447,
+    "id": 446,
     "title": "Konosuba (Season 2)",
     "original_title": null,
     "genres": [],
@@ -13788,7 +13746,7 @@
     "status": "Finished"
   },
   {
-    "id": 448,
+    "id": 447,
     "title": "Overlord (Season 4)",
     "original_title": null,
     "genres": [],
@@ -13824,7 +13782,7 @@
     "status": "Finished"
   },
   {
-    "id": 449,
+    "id": 448,
     "title": "Death Note: Relight 2 – L's Successors (Special)",
     "original_title": null,
     "genres": [],
@@ -13854,7 +13812,7 @@
     "status": "Finished"
   },
   {
-    "id": 450,
+    "id": 449,
     "title": "Kaiju No. 8: Narumi's Week at Work (OVA 1-2)",
     "original_title": null,
     "genres": [],
@@ -13884,7 +13842,7 @@
     "status": "Finished"
   },
   {
-    "id": 451,
+    "id": 450,
     "title": "Steel Ball Run: JoJo's Bizarre Adventure (2nd-3rd Stage)",
     "original_title": null,
     "genres": [],
@@ -13914,7 +13872,7 @@
     "status": "Finished"
   },
   {
-    "id": 452,
+    "id": 451,
     "title": "Mononoke: Chapter III – The Curse of the Serpent",
     "original_title": null,
     "genres": [],
@@ -13944,7 +13902,7 @@
     "status": "Finished"
   },
   {
-    "id": 453,
+    "id": 452,
     "title": "The Ramparts of Ice (Season 2)",
     "original_title": "Koori no Jouheki",
     "genres": [
@@ -13979,7 +13937,7 @@
     "status": "Airing"
   },
   {
-    "id": 454,
+    "id": 453,
     "title": "The God of High School",
     "original_title": null,
     "genres": [],
@@ -14031,7 +13989,7 @@
     ]
   },
   {
-    "id": 455,
+    "id": 454,
     "title": "Blue Box (Season 2)",
     "original_title": "Ao no Hako",
     "genres": [
@@ -14065,7 +14023,7 @@
     "status": "Upcoming"
   },
   {
-    "id": 456,
+    "id": 455,
     "title": "Campfire Cooking in Another World - (S2E12) | Muse IN",
     "original_title": null,
     "genres": [],
@@ -14104,7 +14062,7 @@
     "notes": "Auto-added from Muse India"
   },
   {
-    "id": 457,
+    "id": 456,
     "title": "🔴 SPY×FAMILY (S1～S3) | Anime Marathon",
     "original_title": null,
     "genres": [],
@@ -14143,7 +14101,7 @@
     "notes": "Auto-added from Muse India"
   },
   {
-    "id": 458,
+    "id": 457,
     "title": "Tokyo Revengers (Season 1)",
     "original_title": null,
     "genres": [],
@@ -14475,7 +14433,7 @@
     ]
   },
   {
-    "id": 459,
+    "id": 458,
     "title": "Attack on Titan OAD (Specials)",
     "original_title": null,
     "genres": [],
@@ -14941,7 +14899,7 @@
     ]
   },
   {
-    "id": 460,
+    "id": 459,
     "title": "JoJo's Bizarre Adventure (Season 2 Part-2: Stardust Crusaders – Battle in Egypt)",
     "original_title": null,
     "genres": [],
@@ -15645,7 +15603,7 @@
     ]
   },
   {
-    "id": 461,
+    "id": 460,
     "title": "JoJo's Bizarre Adventure (Season 2 Part-1: Stardust Crusaders)",
     "original_title": null,
     "genres": [],
@@ -16349,7 +16307,7 @@
     ]
   },
   {
-    "id": 462,
+    "id": 461,
     "title": "JoJo's Bizarre Adventure (Season 1 Part-2: Battle Tendency)",
     "original_title": null,
     "genres": [],
@@ -17053,7 +17011,7 @@
     ]
   },
   {
-    "id": 463,
+    "id": 462,
     "title": "JoJo's Bizarre Adventure (Season 3: Diamond Is Unbreakable)",
     "original_title": null,
     "genres": [],
@@ -17757,7 +17715,7 @@
     ]
   },
   {
-    "id": 464,
+    "id": 463,
     "title": "JoJo's Bizarre Adventure (Season 1-2)",
     "original_title": null,
     "genres": [],
@@ -18461,7 +18419,7 @@
     ]
   },
   {
-    "id": 465,
+    "id": 464,
     "title": "Assassination Classroom (Season 2)",
     "original_title": null,
     "genres": [],
@@ -19157,7 +19115,7 @@
     ]
   },
   {
-    "id": 466,
+    "id": 465,
     "title": "JoJo's Bizarre Adventure (Season 1 Part-1: Phantom Blood)",
     "original_title": null,
     "genres": [],
@@ -19861,7 +19819,7 @@
     ]
   },
   {
-    "id": 467,
+    "id": 466,
     "title": "Assassination Classroom (Season 1)",
     "original_title": null,
     "genres": [],
@@ -20557,7 +20515,7 @@
     ]
   },
   {
-    "id": 468,
+    "id": 467,
     "title": "Attack on Titan (Season 4)",
     "original_title": null,
     "genres": [],
@@ -21079,7 +21037,7 @@
     ]
   },
   {
-    "id": 469,
+    "id": 468,
     "title": "Attack on Titan (Season 2)",
     "original_title": null,
     "genres": [],
@@ -21621,7 +21579,7 @@
     ]
   },
   {
-    "id": 470,
+    "id": 469,
     "title": "Attack on Titan (Season 4 Final Part)",
     "original_title": null,
     "genres": [],
@@ -22143,7 +22101,7 @@
     ]
   },
   {
-    "id": 471,
+    "id": 470,
     "title": "Attack on Titan (Season 1)",
     "original_title": null,
     "genres": [],
@@ -22671,7 +22629,7 @@
     ]
   },
   {
-    "id": 472,
+    "id": 471,
     "title": "Attack on Titan (Season 3)",
     "original_title": null,
     "genres": [],
@@ -23207,7 +23165,7 @@
     ]
   },
   {
-    "id": 473,
+    "id": 472,
     "title": "Easygoing Territory Defense by the Optimistic Lord",
     "original_title": null,
     "genres": [],
@@ -23407,7 +23365,7 @@
     ]
   },
   {
-    "id": 474,
+    "id": 473,
     "title": "Zom 100: Bucket List of the Dead",
     "original_title": null,
     "genres": [],
@@ -23621,7 +23579,7 @@
     ]
   },
   {
-    "id": 475,
+    "id": 474,
     "title": "My Unique Skill Makes Me OP even at Level 1",
     "original_title": null,
     "genres": [],
@@ -23827,7 +23785,7 @@
     ]
   },
   {
-    "id": 476,
+    "id": 475,
     "title": "Classroom of the Elite (Season 1)",
     "original_title": null,
     "genres": [],
@@ -24083,7 +24041,7 @@
     ]
   },
   {
-    "id": 477,
+    "id": 476,
     "title": "Classroom of the Elite (Season 2)",
     "original_title": null,
     "genres": [],
@@ -24339,7 +24297,7 @@
     ]
   },
   {
-    "id": 478,
+    "id": 477,
     "title": "Classroom of the Elite (Season 3)",
     "original_title": null,
     "genres": [],
@@ -24595,7 +24553,7 @@
     ]
   },
   {
-    "id": 479,
+    "id": 478,
     "title": "Re:Zero – Starting Life in Another World (Season 3)",
     "original_title": null,
     "genres": [],
@@ -24781,7 +24739,7 @@
     ]
   },
   {
-    "id": 480,
+    "id": 479,
     "title": "Re:Zero – Starting Life in Another World (Season 2)",
     "original_title": null,
     "genres": [],
@@ -24967,7 +24925,7 @@
     ]
   },
   {
-    "id": 481,
+    "id": 480,
     "title": "Re: Zero – Starting Life in Another World (Season 4)",
     "original_title": null,
     "genres": [],
@@ -25159,7 +25117,7 @@
     ]
   },
   {
-    "id": 482,
+    "id": 481,
     "title": "Re:Zero – Starting Life in Another World (Season 1)",
     "original_title": null,
     "genres": [],
@@ -25345,7 +25303,7 @@
     ]
   },
   {
-    "id": 483,
+    "id": 482,
     "title": "Re: Zero – Starting Life in Another World (Season 3 Cour 2)",
     "original_title": null,
     "genres": [],
@@ -25531,7 +25489,7 @@
     ]
   },
   {
-    "id": 484,
+    "id": 483,
     "title": "Re: Zero – Starting Life in Another World (Season 2)",
     "original_title": null,
     "genres": [],
@@ -25717,7 +25675,7 @@
     ]
   },
   {
-    "id": 485,
+    "id": 484,
     "title": "Re: Zero – Starting Life in Another World (Season 3 Cour 1)",
     "original_title": null,
     "genres": [],
@@ -25903,207 +25861,7 @@
     ]
   },
   {
-    "id": 486,
-    "title": "Mushoku Tensei (OVA)",
-    "original_title": null,
-    "genres": [],
-    "season": null,
-    "season_year": null,
-    "episodes": null,
-    "studio": null,
-    "synopsis": null,
-    "poster_url": null,
-    "mal_id": null,
-    "mal_url": null,
-    "anilist_id": null,
-    "anilist_url": null,
-    "imdb_id": null,
-    "imdb_url": null,
-    "imdb_rating": null,
-    "hindi_available": true,
-    "hindi_dubs": [
-      {
-        "platform": "Muse India",
-        "release_date": "2024-08-16",
-        "status": "Finished",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-16",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-15",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "OTT",
-        "release_date": "TBA",
-        "status": "Upcoming",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-18",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-17",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-20",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-19",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-23",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-22",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-21",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-25",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-24",
-        "status": "Airing",
-        "media_type": "series"
-      }
-    ],
-    "notes": null,
-    "status": "Finished",
-    "dubs": [
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-16",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-15",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "OTT",
-        "medium": "OTT",
-        "release_date": "TBA",
-        "status": "Upcoming",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-18",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-17",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-20",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-19",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-23",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-22",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-21",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-25",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-24",
-        "status": "Airing",
-        "media_type": "series"
-      }
-    ]
-  },
-  {
-    "id": 487,
+    "id": 485,
     "title": "Mushoku Tensei: Jobless Reincarnation (Season 1)",
     "original_title": null,
     "genres": [],
@@ -26303,7 +26061,7 @@
     ]
   },
   {
-    "id": 488,
+    "id": 486,
     "title": "Mushoku Tensei (Season 3)",
     "original_title": null,
     "genres": [],
@@ -26489,7 +26247,7 @@
     ]
   },
   {
-    "id": 489,
+    "id": 487,
     "title": "That Time I Got Reincarnated as a Slime (Season 1)",
     "original_title": null,
     "genres": [],
@@ -26729,7 +26487,7 @@
     ]
   },
   {
-    "id": 490,
+    "id": 488,
     "title": "Mushoku Tensei (Season 2 Cour 2)",
     "original_title": null,
     "genres": [],
@@ -26929,179 +26687,7 @@
     ]
   },
   {
-    "id": 491,
-    "title": "Rent-a-Girlfriend (Season 3)",
-    "original_title": null,
-    "genres": [],
-    "season": 3,
-    "season_year": null,
-    "episodes": null,
-    "studio": null,
-    "synopsis": null,
-    "poster_url": null,
-    "mal_id": null,
-    "mal_url": null,
-    "anilist_id": null,
-    "anilist_url": null,
-    "imdb_id": null,
-    "imdb_url": null,
-    "imdb_rating": null,
-    "hindi_available": true,
-    "hindi_dubs": [
-      {
-        "platform": "Crunchyroll",
-        "release_date": "2023-07-29",
-        "status": "Finished",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-17",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-18",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-19",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-20",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-21",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-23",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-22",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-24",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-25",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "platform": "Muse India",
-        "release_date": "2026-12-26",
-        "status": "Airing",
-        "media_type": "series"
-      }
-    ],
-    "notes": null,
-    "status": "Finished",
-    "dubs": [
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-17",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-18",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-19",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-20",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-21",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-23",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-22",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-24",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-25",
-        "status": "Airing",
-        "media_type": "series"
-      },
-      {
-        "language": "Hindi",
-        "platform": "Muse India",
-        "medium": "YouTube",
-        "release_date": "2026-12-26",
-        "status": "Airing",
-        "media_type": "series"
-      }
-    ]
-  },
-  {
-    "id": 492,
+    "id": 489,
     "title": "That Time I Got Reincarnated as a Slime (Season 4)",
     "original_title": null,
     "genres": [],
@@ -27342,7 +26928,7 @@
     ]
   },
   {
-    "id": 493,
+    "id": 490,
     "title": "Mushoku Tensei (Season 1)",
     "original_title": null,
     "genres": [],
@@ -27562,7 +27148,7 @@
     ]
   },
   {
-    "id": 494,
+    "id": 491,
     "title": "Rent-a-Girlfriend (Season 1)",
     "original_title": null,
     "genres": [],
@@ -27734,7 +27320,7 @@
     ]
   },
   {
-    "id": 495,
+    "id": 492,
     "title": "Welcome to Demon School! Iruma-Kun (Season 2)",
     "original_title": null,
     "genres": [],
@@ -28682,7 +28268,7 @@
     ]
   },
   {
-    "id": 496,
+    "id": 493,
     "title": "That Time I Got Reincarnated as a Slime (Season 3)",
     "original_title": null,
     "genres": [],
@@ -28916,7 +28502,7 @@
     ]
   },
   {
-    "id": 497,
+    "id": 494,
     "title": "Mushoku Tensei (Season 2 Cour 1)",
     "original_title": null,
     "genres": [],
@@ -29130,7 +28716,7 @@
     ]
   },
   {
-    "id": 498,
+    "id": 495,
     "title": "Rent-a-Girlfriend (Season 2)",
     "original_title": null,
     "genres": [],
@@ -29302,7 +28888,7 @@
     ]
   },
   {
-    "id": 499,
+    "id": 496,
     "title": "Welcome to Demon School! Iruma-Kun (Season 3)",
     "original_title": null,
     "genres": [],
@@ -30244,7 +29830,7 @@
     ]
   },
   {
-    "id": 500,
+    "id": 497,
     "title": "That Time I Got Reincarnated as a Slime (Season 2)",
     "original_title": null,
     "genres": [],
@@ -30478,7 +30064,7 @@
     ]
   },
   {
-    "id": 501,
+    "id": 498,
     "title": "Mushoku Tensei (Season 2)",
     "original_title": null,
     "genres": [],
@@ -30692,7 +30278,7 @@
     ]
   },
   {
-    "id": 502,
+    "id": 499,
     "title": "Rent-a-Girlfriend (Season 4)",
     "original_title": null,
     "genres": [],
@@ -30864,7 +30450,7 @@
     ]
   },
   {
-    "id": 503,
+    "id": 500,
     "title": "Welcome to Demon School! Iruma-Kun (Season 1)",
     "original_title": null,
     "genres": [],
@@ -31812,6 +31398,478 @@
     ]
   },
   {
+    "id": 501,
+    "title": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
+    "original_title": null,
+    "genres": [],
+    "season": null,
+    "season_year": null,
+    "episodes": null,
+    "studio": null,
+    "synopsis": null,
+    "poster_url": null,
+    "mal_id": null,
+    "mal_url": null,
+    "anilist_id": null,
+    "anilist_url": null,
+    "imdb_id": null,
+    "imdb_url": null,
+    "imdb_rating": null,
+    "hindi_available": true,
+    "hindi_dubs": [
+      {
+        "platform": "Crunchyroll",
+        "release_date": "2024-04-23",
+        "status": "Finished",
+        "media_type": "series"
+      },
+      {
+        "platform": "Anime Times (Prime Video)",
+        "release_date": "2025-08-01",
+        "status": "Finished",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2025-12-05",
+        "status": "Finished",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-27",
+        "status": "Airing",
+        "media_type": "series"
+      }
+    ],
+    "notes": null,
+    "status": "Finished",
+    "dubs": [
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-27",
+        "status": "Airing",
+        "media_type": "series"
+      }
+    ]
+  },
+  {
+    "id": 502,
+    "title": "Mushoku Tensei (OVA)",
+    "original_title": null,
+    "genres": [],
+    "season": null,
+    "season_year": null,
+    "episodes": null,
+    "studio": null,
+    "synopsis": null,
+    "poster_url": null,
+    "mal_id": null,
+    "mal_url": null,
+    "anilist_id": null,
+    "anilist_url": null,
+    "imdb_id": null,
+    "imdb_url": null,
+    "imdb_rating": null,
+    "hindi_available": true,
+    "hindi_dubs": [
+      {
+        "platform": "Muse India",
+        "release_date": "2024-08-16",
+        "status": "Finished",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-16",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-15",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "OTT",
+        "release_date": "TBA",
+        "status": "Upcoming",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-18",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-17",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-20",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-19",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-23",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-22",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-21",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-25",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-24",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-27",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-26",
+        "status": "Airing",
+        "media_type": "series"
+      }
+    ],
+    "notes": null,
+    "status": "Finished",
+    "dubs": [
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-16",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-15",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "OTT",
+        "medium": "OTT",
+        "release_date": "TBA",
+        "status": "Upcoming",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-18",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-17",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-20",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-19",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-23",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-22",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-21",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-25",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-24",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-27",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-26",
+        "status": "Airing",
+        "media_type": "series"
+      }
+    ]
+  },
+  {
+    "id": 503,
+    "title": "Rent-a-Girlfriend (Season 3)",
+    "original_title": null,
+    "genres": [],
+    "season": 3,
+    "season_year": null,
+    "episodes": null,
+    "studio": null,
+    "synopsis": null,
+    "poster_url": null,
+    "mal_id": null,
+    "mal_url": null,
+    "anilist_id": null,
+    "anilist_url": null,
+    "imdb_id": null,
+    "imdb_url": null,
+    "imdb_rating": null,
+    "hindi_available": true,
+    "hindi_dubs": [
+      {
+        "platform": "Crunchyroll",
+        "release_date": "2023-07-29",
+        "status": "Finished",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-17",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-18",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-19",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-20",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-21",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-23",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-22",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-24",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-25",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-26",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-27",
+        "status": "Airing",
+        "media_type": "series"
+      }
+    ],
+    "notes": null,
+    "status": "Finished",
+    "dubs": [
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-17",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-18",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-19",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-20",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-21",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-23",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-22",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-24",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-25",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-26",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-27",
+        "status": "Airing",
+        "media_type": "series"
+      }
+    ]
+  },
+  {
     "id": 504,
     "title": "HUNTER×HUNTER - | Muse IN",
     "original_title": null,
@@ -32344,6 +32402,12 @@
       {
         "platform": "Muse India",
         "release_date": "2026-12-26",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "platform": "Muse India",
+        "release_date": "2026-12-27",
         "status": "Airing",
         "media_type": "series"
       }
@@ -33034,6 +33098,14 @@
         "platform": "Muse India",
         "medium": "YouTube",
         "release_date": "2026-12-26",
+        "status": "Airing",
+        "media_type": "series"
+      },
+      {
+        "language": "Hindi",
+        "platform": "Muse India",
+        "medium": "YouTube",
+        "release_date": "2026-12-27",
         "status": "Airing",
         "media_type": "series"
       }
