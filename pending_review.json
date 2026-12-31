@@ -1046,5 +1046,25 @@
     "confidence_score": 30,
     "confidence_reason": "Lineup / multi-anime post requires manual splitting",
     "extracted_clean_title": "Disney Channel Premieres Doraemon: Nobita’s Dinosaur 2006 in India The film premieres in Hindi, Tamil and Telugu on January 1, 2027, as a New Year Special on Disney Channel"
+  },
+  {
+    "video_id": "https://animemirchi.com/netflix-winter-2027-hindi-tamil-telugu-dub-anime/",
+    "video_title": "[AnimeMirchi] Netflix Winter 2027 Hindi, Tamil, Telugu Dub Anime Lineup Revealed Sakamoto Days Season 2 and Bride of the Barrier Master lead Netflix’s Winter 2027 anime lineup in India",
+    "video_url": "https://animemirchi.com/netflix-winter-2027-hindi-tamil-telugu-dub-anime/",
+    "published_at": "Thu, 31 Dec 2026 11:30:00 +0000",
+    "source": "website:animemirchi",
+    "detected_languages": [
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "detected_channels": [],
+    "medium": "OTT",
+    "is_lineup": true,
+    "status": "needs_review",
+    "notes": "⚠️ LINEUP / MULTI-ANIME ARTICLE: Do NOT accept as a single entry! Open link to extract individual anime titles.",
+    "confidence_score": 30,
+    "confidence_reason": "Lineup / multi-anime post requires manual splitting",
+    "extracted_clean_title": "Netflix Winter 2027 Hindi, Tamil, Telugu Dub Anime Lineup Revealed Sakamoto Days Season 2 and Bride of the Barrier Master lead Netflix’s Winter 2027 anime lineup in India"
   }
 ]
